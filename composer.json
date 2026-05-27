@@ -6,7 +6,7 @@
   },
   "require": {
     "hassankhan/config": "^2.0",
-    "symfony/yaml": "^4.2",
+    "symfony/yaml": "^5.4",
     "ext-json": "*",
     "bramus/router": "~1.4"
   }
